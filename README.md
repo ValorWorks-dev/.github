@@ -20,10 +20,6 @@ This GitHub organization is where the code, configuration, and tooling behind th
 
 **Autonomis AI** — On-prem LLM appliance for legal and accounting SMBs. Built around a Dell T550 + RTX 5000 Ada platform running vLLM, Qdrant, LibreChat, and RAGFlow, with Entra SSO and FortiGate-segmented networking. Built for clients who need real AI capability without sending their data to someone else's cloud.
 
-**PC-Pal** — A micro-SaaS in the IT support space. More to come once it ships.
-
-**Valor & Co. Printables** — Norse-inspired digital products for parents. Lives mostly on Etsy; supporting assets and tooling are tracked here.
-
 **MSP Tooling** — PowerShell utilities, Sigma rule sets, threat-hunting skills, and operational scripts from real Tier 2/3 work. Some open, some private depending on what they touch.
 
 **[valorworks.dev](https://valorworks.dev)** — The technical writing side: incident write-ups, homelab projects, and field notes from running real environments under real pressure.
